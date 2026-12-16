@@ -4,13 +4,13 @@
       "id": "1",
       "name": "SPARCK MESSAGE",
       "packageName": "com.sparck.messages",
-      "versionName": "2.1",
-      "versionCode": 21,
+      "versionName": "4.0",
+      "versionCode": 4,
       "category": "Messaging",
       "size": "245 KB",
-      "shortDesc": "Custom SMS, themes, bubbles & reactions",
+      "shortDesc": "Custom SMS, themes, bubbles & dark mode",
       "description": "Toleo la SPARCK MESSAGE lenye Dark Royal UI na mipangilio ya bubbles.",
-      "apkUrl": "",
+      "apkUrl": "https://github.com/Emmanueli47/SPARCK-STORE/releases/download/V3.1/SPARCK_MESSAGE_v4.0.apk",
       "featured": true
     },
     {
@@ -22,8 +22,8 @@
       "category": "Media",
       "size": "19 MB",
       "shortDesc": "Rotating CD cover, lyrics & party sync",
-      "description": "Music player yenye rotating CD album art, lyrics, na party sync.",
-      "apkUrl": "",
+      "description": "Music player yenye rotating CD cover, lyrics na party mode.",
+      "apkUrl": "https://github.com/Emmanueli47/SPARCK-STORE/releases/download/V3.1/SPARCK_MUSIC_v3.1.apk",
       "featured": false
     }
   ]
