@@ -1,4 +1,16 @@
 {
+  "storeName": "SPARCK STORE",
+  "developer": "SPARCK",
+  "theme": "Dark Royal",
+  "updatedAt": "2026-12-16",
+  "palette": {
+    "background": "#0B0C17",
+    "surface": "#141628",
+    "accentGold": "#FBBF24",
+    "accentPurple": "#C4B5FD",
+    "userBubble": "#6D28D9",
+    "botBubble": "#1A1D33"
+  },
   "apps": [
     {
       "id": "1",
@@ -8,6 +20,7 @@
       "versionCode": 4,
       "category": "Messaging",
       "size": "245 KB",
+      "featured": true,
       "shortDesc": "Custom SMS, themes, bubbles & dark mode",
       "description": "Toleo la SPARCK MESSAGE lenye Dark Royal UI, conversation threading, na mipangilio ya bubbles.",
       "iconUrl": "https://github.com/Emmanueli47/SPARCK-STORE/releases/download/V2.2.1/file_0000000018f482089fd66433be313bb8.png",
@@ -18,8 +31,7 @@
         "https://github.com/user-attachments/assets/1e253a7b-6b71-491b-82b1-dce98b79a440",
         "https://github.com/user-attachments/assets/102cd1aa-a09a-44bc-ba2e-7b173529260b",
         "https://github.com/user-attachments/assets/971baeb4-633a-4eaa-8f4b-0e2fe9b89a30"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "2",
@@ -29,12 +41,17 @@
       "versionCode": 31,
       "category": "Media",
       "size": "582 KB",
+      "featured": true,
       "shortDesc": "Rotating CD cover, lyrics & party sync",
       "description": "Music player yenye rotating CD album art, lyrics, na party sync.",
       "iconUrl": "",
       "apkUrl": "https://github.com/Emmanueli47/SPARCK-STORE/releases/download/V3.1/SPARCK.MUSIC_signed.apk",
-      "screenshots": [],
-      "featured": false
+      "screenshots": [
+        "https://github.com/user-attachments/assets/d5bfd362-e374-4190-8fb3-d108d3603522",
+        "https://github.com/user-attachments/assets/f1a56f92-a935-4696-92df-5cc50be4d8da",
+        "https://github.com/user-attachments/assets/e2109133-36f2-4bf4-91b6-52e385169cdb",
+        "https://github.com/user-attachments/assets/efc3e6e3-1c76-4208-b369-005066b7e5bf"
+      ]
     }
   ]
 }
