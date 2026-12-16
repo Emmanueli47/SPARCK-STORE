@@ -1,0 +1,30 @@
+{
+  "apps": [
+    {
+      "id": "1",
+      "name": "SPARCK MESSAGE",
+      "packageName": "com.sparck.messages",
+      "versionName": "2.1",
+      "versionCode": 21,
+      "category": "Messaging",
+      "size": "245 KB",
+      "shortDesc": "Custom SMS, themes, bubbles & reactions",
+      "description": "Toleo la SPARCK MESSAGE lenye Dark Royal UI na mipangilio ya bubbles.",
+      "apkUrl": "",
+      "featured": true
+    },
+    {
+      "id": "2",
+      "name": "SPARCK MUSIC",
+      "packageName": "com.sparck.music",
+      "versionName": "3.1",
+      "versionCode": 31,
+      "category": "Media",
+      "size": "19 MB",
+      "shortDesc": "Rotating CD cover, lyrics & party sync",
+      "description": "Music player yenye rotating CD album art, lyrics, na party sync.",
+      "apkUrl": "",
+      "featured": false
+    }
+  ]
+}
