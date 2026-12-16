@@ -9,8 +9,10 @@
       "category": "Messaging",
       "size": "245 KB",
       "shortDesc": "Custom SMS, themes, bubbles & dark mode",
-      "description": "Toleo la SPARCK MESSAGE lenye Dark Royal UI na mipangilio ya bubbles.",
+      "description": "Toleo la SPARCK MESSAGE lenye Dark Royal UI, conversation threading, na mipangilio ya bubbles.",
+      "iconUrl": "",
       "apkUrl": "https://github.com/Emmanueli47/SPARCK-STORE/releases/download/V3.1/SPARCK_MESSAGE_v4.0.apk",
+      "screenshots": [],
       "featured": true
     },
     {
@@ -22,8 +24,10 @@
       "category": "Media",
       "size": "19 MB",
       "shortDesc": "Rotating CD cover, lyrics & party sync",
-      "description": "Music player yenye rotating CD cover, lyrics na party mode.",
+      "description": "Music player yenye rotating CD album art, lyrics, na party sync.",
+      "iconUrl": "",
       "apkUrl": "https://github.com/Emmanueli47/SPARCK-STORE/releases/download/V3.1/SPARCK_MUSIC_v3.1.apk",
+      "screenshots": [],
       "featured": false
     }
   ]
