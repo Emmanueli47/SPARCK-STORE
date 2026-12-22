@@ -52,6 +52,21 @@
         "https://github.com/user-attachments/assets/e2109133-36f2-4bf4-91b6-52e385169cdb",
         "https://github.com/user-attachments/assets/efc3e6e3-1c76-4208-b369-005066b7e5bf"
       ]
+    },
+    {
+      "id": "3",
+      "name": "GTA SAN MODE V5",
+      "packageName": "com.rockstargames.gtasa",
+      "versionName": "V5",
+      "versionCode": 5,
+      "category": "Games",
+      "size": "18.5 MB",
+      "featured": true,
+      "shortDesc": "GTA San Andreas mod (AML 1.2.4, FLA 7.6)",
+      "description": "Toleo la GTA SAN MODE V5 lililopakiwa kwenye release ya V4.1.",
+      "iconUrl": "",
+      "apkUrl": "https://github.com/Emmanueli47/SPARCK-STORE/releases/download/V4.1/GTASA.2.00.AML1.2.4.FLA7.6.Unprotected.apk",
+      "screenshots": []
     }
   ]
 }
